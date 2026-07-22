@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Hyderabad Travel Guide & Registration</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f4f4;
+      color: #333;
+    }
+
+    header {
+      background-color: #007bff;
+      color: white;
+      padding: 1em 0;
+      text-align: center;
+    }
+
+    nav ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      text-align: center;
+      background-color: #333;
+    }
+
+    nav ul li {
+      display: inline;
+      margin: 0 15px;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      padding: 0.5em 1em;
+      display: inline-block;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 20px auto;
+      padding: 20px;
+      background-color: white;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .place-card {
+      border: 1px solid #ddd;
+      padding: 15px;
+      margin-bottom: 20px;
+      border-radius: 5px;
+      display: flex;
+      gap: 20px;
+      align-items: center;
+    }
+
+    .place-card img {
+      max-width: 200px;
+      height: auto;
+      border-radius: 5px;
+    }
+
+    .place-info h3 {
+      margin-top: 0;
+      color: #007bff;
+    }
+
+    .registration-form h2,
+    .place-info p,
+    .place-info a {
+      line-height: 1.6;
+    }
+
+    .form-group {
+      margin-bottom: 15px;
+    }
+
+    .form-group label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: bold;
+    }
+
+    .form-group input[type="text"],
+    .form-group input[type="email"],
+    .form-group input[type="date"],
+    .form-group input[type="number"] {
+      width: calc(100% - 12px);
+      padding: 8px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      box-sizing: border-box;
+    }
+
+    .form-group button,
+    input[type="submit"],
+    input[type="reset"],
+    .back-btn {
+      background-color: #28a745;
+      color: white;
+      padding: 10px 15px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 1em;
+      margin-right: 10px;
+    }
+
+    .form-group button:hover,
+    .back-btn:hover,
+    input[type="submit"]:hover {
+      background-color: #1e7e34;
+    }
+
+    .payment-section {
+      display: none;
+      border: 1px solid #ccc;
+      padding: 15px;
+      margin-top: 20px;
+      border-radius: 5px;
+      background: #e9ffe9;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1em 0;
+      background-color: #333;
+      color: white;
+      position: sticky;
+      bottom: 0;
+      width: 100%;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Welcome to Hyderabad!</h1>
+    <p>Explore the Pearl City</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#places">Famous Places</a></li>
+      <li><a href="#register">Registration</a></li>
+    </ul>
+  </nav>
+
+  <div class="container" id="places">
+    <h2>Discover Hyderabad's Gems</h2>
+
+    
+        <div class="place-card">
+            <img src="https://images.unsplash.com/photo-1551161242-b5af797b7233?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8Y2hhcm1pbmFyJTJDJTIwaHlkZXJhYmFkJTJDJTIwaW5kaWF8ZW58MHx8MHx8fDA%3D" alt="Charminar">
+            <div class="place-info">
+                <h3>Charminar</h3>
+                <p>The Charminar, an iconic landmark of Hyderabad, is a historical monument built in 1591. It stands as a testament to the city's rich history and architectural brilliance.</p>
+                <a href="https://en.wikipedia.org/wiki/Charminar" target="_blank">Read more on Wikipedia</a>
+            </div>
+        </div>
+
+            
+        <div class="place-card">
+            <img src="https://hyderabadtourpackage.in/images/places-to-visit/ramoji-film-city-hyderabad-entryfee-timings-tour-package-header.jpg" alt="Ramoji Film City">
+            <div class="place-info">
+                <h3>Ramoji Film City</h3>
+                <p>Ramoji Film City is one of the largest integrated film studio complexes in the world. It offers guided tours, theme parks, and live shows, making it a must-visit for entertainment lovers.</p>
+                <a href="https://en.wikipedia.org/wiki/Ramoji_Film_City" target="_blank">Read more on Wikipedia</a>
+            </div>
+        </div>
+
+        <div class="place-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1tiuSmNb7H31jaNfWGY2yqMghw37abXKltQ&s" alt="Sangi Temple">
+            <div class="place-info">
+                <h3>Sangi Temple</h3>
+                <p>Sangi Temple is located atop a hill and offers a peaceful and scenic environment. It is dedicated to Lord Shiva and is popular among pilgrims and nature lovers alike.</p>
+                <a href="https://en.wikipedia.org/wiki/Sangi_Temple" target="_blank">Read more on Wikipedia</a>
+            </div>
+        </div>
+
+        <div class="place-card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/a/ac/Salar_Jung_Museum%2C_Hyderabad%2C_India.jpg" alt="Salar Jung Museum">
+            <div class="place-info">
+                <h3>Salar Jung Museum</h3>
+                <p>The Salar Jung Museum is one of the largest art museums in India. It displays a vast collection of sculptures, paintings, and artifacts from different cultures and periods.</p>
+                <a href="https://en.wikipedia.org/wiki/Salar_Jung_Museum" target="_blank">Read more on Wikipedia</a>
+            </div>
+        </div>
+
+        <div class="place-card">
+            <img src="https://sceneloc8.com/wp-content/uploads/2024/03/Tank-Bund.png" alt="Tank Bund">
+            <div class="place-info">
+                <h3>Tank Bund</h3>
+                <p>Tank Bund is a popular promenade that connects Hussain Sagar Lake with several statues of prominent historical figures. It’s a great place for a walk and offers a beautiful view of the lake.</p>
+                <a href="https://en.wikipedia.org/wiki/Tank_Bund" target="_blank">Read more on Wikipedia</a>
+            </div>
+        </div>
+
+        <div class="place-card">
+            <img src="https://www.hotelierindia.com/cloud/2022/01/24/Statue-of-Equality-in-Hyderabad.jpg" alt="Statue of Equality">
+            <div class="place-info">
+                <h3>Statue of Equality</h3>
+                <p>The Statue of Equality is a magnificent bronze statue of Sri Ramanuja, located in Hyderabad. It stands as a symbol of equality and spirituality, attracting thousands of visitors.</p>
+                <a href="https://en.wikipedia.org/wiki/Statue_of_Equality" target="_blank">Read more on Wikipedia</a>
+            </div>
+        </div>
+
+        <div class="place-card">
+            <img src="https://farm4.staticflickr.com/3795/9490070359_93d2cb83e2_c.jpg" alt="Ammapalle Temple">
+            <div class="place-info">
+                <h3>Ammapalle Temple</h3>
+                <p>Ammapalle Temple is a popular pilgrimage site located near Hyderabad, dedicated to the goddess Bhagyalakshmi. It is known for its serene atmosphere and spiritual significance.</p>
+                <a href="https://en.wikipedia.org/wiki/Ammapalle_Temple" target="_blank">Read more on Wikipedia</a>
+            </div>
+        </div>
+</div>
+
+  <div class="container" id="register">
+    <h2>Register for Your Tour</h2>
+    <form id="tourForm" method="POST" action="save_registrations.php" >
+
+      <div class="form-group">
+        <label>First Name:</label>
+        <input type="text" name="first_name" required>
+      </div>
+
+      <div class="form-group">
+        <label>Last Name:</label>
+        <input type="text" name="last_name" required>
+      </div>
+
+      <div class="form-group">
+        <label>Gender:</label>
+        <input type="radio" name="gender" value="M" required> Male
+        <input type="radio" name="gender" value="F" required> Female
+      </div>
+
+      <div class="form-group">
+        <label>Age:</label>
+        <input type="radio" name="age_group" value="<18" required> <18
+        <input type="radio" name="age_group" value=">18" required> >18
+      </div>
+
+      <div class="form-group">
+        <label>Email ID:</label>
+        <input type="email" name="email_id" required>
+      </div>
+
+      <h3>Itinerary</h3>
+      <p><strong>Day 1:</strong> Ramoji Film City, Sangi Temple</p>
+      <p><strong>Day 2:</strong> Charminar, Salar Jung Museum, Tank Bund</p>
+      <p><strong>Day 3:</strong> Statue of Equality, Ammapalle Temple</p>
+
+      <div class="form-group">
+        <label>Choose Days to Visit (₹500 per day):</label><br/>
+        <input type="checkbox" class="day" value="1"> Day 1 - 26-05-25<br/>
+        <input type="checkbox" class="day" value="1"> Day 2 - 27-05-25<br/>
+        <input type="checkbox" class="day" value="1"> Day 3 - 28-05-25<br/>
+      </div>
+
+      <div class="form-group">
+        <strong>Total Amount: Rs.<span id="amount">0</span></strong>
+      </div>
+
+      <input type="submit" value="Submit">
+      <input type="reset" value="Reset"><br><br>
+
+      <h2>NOTE:</h2>
+      <p>We are arranging a bus on all three days. Kindly gather at Secunderabad.</p>
+
+      <h3>For queries, contact: 9867576334, 9867576335</h3>
+    </form>
+
+    <div id="paymentSection" class="payment-section">
+      <h3>Payment Info</h3>
+      <p>You selected <span id="selectedDays"></span> day(s).</p>
+      <p>Total Amount: Rs.<span id="finalAmount"></span></p>
+      <p>Thanks for registering!</p>
+      <button class="back-btn" onclick="goBack()">Prev</button>
+       <button class="back-btn" id="submitFinal" onclick="submitFinal()">Submit Final</button>
+
+    </div>
+  </div>
+  
+<script>
+  const checkboxes = document.querySelectorAll(".day");
+  const amountSpan = document.getElementById("amount");
+  const form = document.getElementById("tourForm");
+  const paymentSection = document.getElementById("paymentSection");
+  const selectedDaysSpan = document.getElementById("selectedDays");
+  const finalAmountSpan = document.getElementById("finalAmount");
+
+  checkboxes.forEach(cb => {
+    cb.addEventListener("change", () => {
+      const count = document.querySelectorAll(".day:checked").length;
+      amountSpan.textContent = count * 500;
+    });
+  });
+
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    const count = document.querySelectorAll(".day:checked").length;
+    if (count === 0) {
+      alert("Please select at least one day.");
+      return;
+    }
+    selectedDaysSpan.textContent = count;
+    finalAmountSpan.textContent = count * 500;
+    paymentSection.style.display = "block";
+    form.style.display = "none";
+  });
+
+  function goBack() {
+    paymentSection.style.display = "none";
+    form.style.display = "block";
+  }
+
+  
+function submitFinal() {
+  // Inject number of selected days as hidden input
+  const count = document.querySelectorAll(".day:checked").length;
+  const hiddenInput = document.createElement("input");
+  hiddenInput.type = "hidden";
+  hiddenInput.name = "days_selected";
+  hiddenInput.value = count;
+  form.appendChild(hiddenInput);
+  form.submit(); // real submission
+}
+
+  
+  
+</script>
+
+</body>
+</html>
